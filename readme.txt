@@ -4,7 +4,7 @@ Tags: menus, navigation, import export, migration
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.21
+Stable tag: 1.0.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,7 @@ MenuPilot is a focused menu import and export plugin designed to help you move *
 
 Unlike basic import tools, MenuPilot shows you exactly what will happen **before anything is imported**. You can review the menu structure, see which items match existing content, resolve missing items, and proceed only when everything is clear.
 
-This makes MenuPilot ideal for moving menus from **staging to production**, local development to live sites, or between similar environments — without overwriting existing menus or breaking links silently.
+This makes MenuPilot ideal for moving menus from **staging to production**, local development to live sites, or between similar environments, without overwriting existing menus or breaking links silently.
 
 ### What MenuPilot Does
 - Exports a single navigation menu as a JSON file
@@ -30,13 +30,13 @@ This makes MenuPilot ideal for moving menus from **staging to production**, loca
 
 ### What MenuPilot Does Not Support
 
-* **Multisite** — Each subsite is managed independently; cross-site menu copying is not supported
-* **Bulk export/import** — MenuPilot handles one menu at a time by design
-* **Mega menu metadata** — Custom fields added by mega menu plugins are not preserved
-* **WP-CLI** — No command-line interface; all operations are performed in the admin UI
-* **Scheduled/automated imports** — Imports are triggered manually; no cron or automation support
-* **Media files** — Images referenced in menu items are not bundled in exports
-* **Non-standard menu item types** — Only core WordPress types (post, page, taxonomy, custom link) are supported
+* **Multisite**: Each subsite is managed independently; cross-site menu copying is not supported
+* **Bulk export/import**: MenuPilot handles one menu at a time by design
+* **Mega menu metadata**: Custom fields added by mega menu plugins are not preserved
+* **WP-CLI**: No command-line interface; all operations are performed in the admin UI
+* **Scheduled/automated imports**: Imports are triggered manually; no cron or automation support
+* **Media files**: Images referenced in menu items are not bundled in exports
+* **Non-standard menu item types**: Only core WordPress types (post, page, taxonomy, custom link) are supported
 
 == Features ==
 
@@ -196,7 +196,7 @@ Go to **MenuPilot → History** to view all import and export actions. You can f
 * Backups are now stored in a dedicated `wp_menupilot_backups` database table instead of `wp_options`, eliminating serialized blob bloat and improving query performance
 * Auto-backup on menu save now correctly captures the state after WordPress finishes processing all item changes (adds, updates, deletes)
 * Fixed: restoring an older backup after restoring a newer one now correctly removes items that were deleted between saves
-* Removed unused frontend stylesheet and script — MenuPilot is admin-only and ships no frontend assets
+* Removed unused frontend stylesheet and script. MenuPilot is admin-only and ships no frontend assets
 * Existing backups stored in `wp_options` are automatically migrated to the new table on first admin page load after update
 
 = 1.0.3 =
@@ -230,3 +230,14 @@ Backup & Restore, Import/Export History Logs, and UI improvements.
 
 = 1.0.0 =
 Initial release.
+
+== Credits ==
+
+Built and maintained by <a href="https://mayankmajeji.com/" rel="friend" title="Mayank Majeji">Mayank Majeji</a>, co-founder of <a href="https://pluginauditor.com/" rel="friend">Plugin Auditor</a> and <a href="https://unmaskwp.com/" rel="friend">UnmaskWP</a>.
+
+= More free plugins by the author =
+
+* <a href="https://wordpress.org/plugins/ultimate-auditor/">Ultimate Auditor</a>: check the plugins on your site for security and quality issues, from your WordPress admin.
+* <a href="https://wordpress.org/plugins/smart-captcha-alternative-with-cloudflare-turnstile/">Smart CAPTCHA Alternative with Cloudflare Turnstile</a>: stop form spam with Cloudflare Turnstile.
+
+If this plugin helps you, a rating on WordPress.org helps others find it.
